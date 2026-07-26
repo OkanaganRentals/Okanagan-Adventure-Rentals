@@ -4,58 +4,48 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: {
-          50: "#eff6ff",
-          100: "#dbeafe",
-          200: "#bfdbfe",
-          300: "#93c5fd",
-          400: "#60a5fa",
-          500: "#3b82f6",
-          600: "#2563eb",
-          700: "#1d4ed8",
-          800: "#1e40af",
-          900: "#1e3a8a",
+        lake: {
+          ink: "#082f38",
+          deep: "#0c4a57",
+          mid: "#147a8c",
+          light: "#d8eef2",
         },
-        ocean: {
-          50: "#f0f9ff",
-          100: "#e0f2fe",
-          200: "#bae6fd",
-          300: "#7dd3fc",
-          400: "#38bdf8",
-          500: "#0ea5e9",
-          600: "#0284c7",
-          700: "#0369a1",
-          800: "#075985",
-          900: "#0c4a6e",
+        sun: {
+          DEFAULT: "#d4a017",
+          soft: "#f3e2a8",
         },
+        foam: "#f7fafb",
+        mist: "#e4eef1",
+        stone: "#5c6b70",
+        ink: "#102226",
       },
       fontFamily: {
-        sans: ["Montserrat", "ui-sans-serif", "system-ui"],
-        serif: ["Georgia", "ui-serif"],
+        display: ["Fraunces", "ui-serif", "Georgia", "serif"],
+        sans: ["Sora", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       animation: {
-        "fade-in": "fadeIn 0.5s ease-in-out",
-        "slide-up": "slideUp 0.3s ease-out",
-        "bounce-gentle": "bounceGentle 2s infinite",
+        "fade-up": "fadeUp 0.9s ease-out both",
+        "fade-in": "fadeIn 1.1s ease-out both",
+        "slow-zoom": "slowZoom 18s ease-out both",
+        "reveal": "reveal 0.8s ease-out both",
       },
       keyframes: {
+        fadeUp: {
+          "0%": { opacity: "0", transform: "translateY(28px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
         fadeIn: {
           "0%": { opacity: "0" },
           "100%": { opacity: "1" },
         },
-        slideUp: {
-          "0%": { transform: "translateY(20px)", opacity: "0" },
-          "100%": { transform: "translateY(0)", opacity: "1" },
+        slowZoom: {
+          "0%": { transform: "scale(1.08)" },
+          "100%": { transform: "scale(1)" },
         },
-        bounceGentle: {
-          "0%, 100%": { transform: "translateY(0)" },
-          "50%": { transform: "translateY(-5px)" },
+        reveal: {
+          "0%": { opacity: "0", transform: "translateY(40px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
         },
-      },
-      boxShadow: {
-        boat: "0 10px 25px -5px rgba(59, 130, 246, 0.1), 0 10px 10px -5px rgba(59, 130, 246, 0.04)",
-        "boat-hover":
-          "0 20px 25px -5px rgba(59, 130, 246, 0.2), 0 10px 10px -5px rgba(59, 130, 246, 0.1)",
       },
     },
   },
